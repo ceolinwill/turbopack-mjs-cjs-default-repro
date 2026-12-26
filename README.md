@@ -29,3 +29,5 @@ turbopack: undefined
 
 - next 16.6.0-canary.36
 - Node.js v24.22.0, macOS
+
+Reported in https://github.com/vercel/next.js/issues/103907
