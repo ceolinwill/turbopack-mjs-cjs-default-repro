@@ -1,0 +1,11 @@
+{
+  "name": "turbopack-mjs-cjs-default-repro",
+  "private": true,
+  "scripts": {
+    "node": "node --input-type=module -e \"import { color } from './lib/index.mjs'; console.log('node:', color)\"",
+    "turbopack": "next build --turbopack && node print.mjs turbopack",
+    "webpack": "next build --webpack && node print.mjs webpack",
+    "repro": "npm run -s node && npm run -s webpack && npm run -s turbopack"
+  },
+  "dependencies": { "next": "16.6.0-canary.36", "react": "19.3.1", "react-dom": "19.3.1" }
+}
